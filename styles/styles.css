@@ -1,0 +1,176 @@
+/*
+color scheme for this site:
+#27BB36 - lime green
+#37DE55 - mint green
+#0B570F - dark green
+#09210C - black
+#FCFCE1 - cream white
+*/
+
+body {          Background-color: #37DE55;
+                background-image: url(/images/noelshellybanner.gif);
+                font-size: 1em;
+                font-weight:italic;
+                color: #0B570F;
+                text-align: left;
+                font-family: arial;
+            
+            }
+
+h2 {            
+                color:#FCFCE1;
+                font-family: Helvetica;
+                font-weight: bold;
+                font-size: 2em;
+        
+                
+            }
+ul {            background-color: #FCFCE1;
+                width: 74.5%;
+                color:black;
+                padding: 20px;
+                border: 1px solid lightgray;
+
+
+            }
+
+hr {
+    color:#0B570F;
+    border: 1px solid #0B570F;
+    
+}
+
+h3 {
+    font-size: 25px;
+}
+
+a {
+    color:#37DE55;
+
+}
+
+td {
+    color:antiquewhite;
+}
+
+caption {
+      color:antiquewhite;
+      font-family:Georgia;
+      font-size: 3em;
+
+}
+
+div.info {
+    font-size: 1em;
+    width: 40%;
+
+    
+}
+
+div.skip {
+    padding: 40px;
+
+}
+
+a:visited {
+    color:#FCFCE1;
+}
+
+p {
+    color:antiquewhite;
+}
+
+ul#navigation
+{
+    Color:white;
+    padding: 10px;
+    display:flex;
+    justify-content: center;
+    flex-wrap:wrap;
+    gap: 30px;
+    font-size: 20px;
+}
+
+a:hover {
+    color:lightgreen;
+
+}
+
+p#alert {
+    color:black;
+    font-family: Impact;
+    font-weight: bold;
+    font-size:3em;
+    background-color:white;
+    width: 40%;
+}
+.tempclass {
+   font-style: italic;
+   color: black;
+ }
+
+main {
+background-color: #0B570F;
+font-family: italic;
+color: black;
+
+}
+
+
+ul#navigation a 
+{
+    background-color: black;
+    padding: 5px;
+    margin: 5px;
+    border-radius: 5px;
+    font-size: 1em;
+
+}
+
+section#parent
+{
+ display: flex;
+ gap:5px;
+ 
+}
+
+
+
+article.card
+ {
+    position:relative;
+    border: 2px solid black;
+    padding: 5px;
+    border-radius: 12px;
+    background-color:#27BB36;
+ }
+ section.gallery {
+
+    display:grid;
+    grid-template-columns: 400px 250px;
+    width:40%;
+    gap:50px;
+    
+ }
+.card ul{
+    background-color: white;
+    
+}
+
+#h2{
+    position: absolute;
+    top: -10px;
+    right: -1px;
+    font-size:23px;
+    border:1px solid black;
+    background-color: #0B570F;
+}
+#father{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    width:30%;
+
+
+
+}
